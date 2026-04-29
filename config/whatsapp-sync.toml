@@ -1,0 +1,3 @@
+[whatsappWebSync]
+# Defaults to false. When false, sync skips the "Archived" container entry.
+includeArchivedChats = false
